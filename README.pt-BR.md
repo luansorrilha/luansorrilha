@@ -15,10 +15,10 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/luansorrilha">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:luansorrilha21@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -26,30 +26,26 @@
 
 ## Sobre mim
 
-Sou estagiário de TI na CellCorp e estudante de Análise e Desenvolvimento de Sistemas na Universidade Paulista (UNIP), com interesse em engenharia de software, automação empresarial e soluções tecnológicas.
+Sou estagiário de TI na CellCorp e estudante de Análise e Desenvolvimento de Sistemas na UNIP, com foco em desenvolvimento de software, integração de APIs e automação de processos.
 
-Atuo no desenvolvimento de sistemas internos, integração de APIs e automação de processos empresariais, combinando conhecimento técnico com uma visão prática das necessidades do negócio.
-
-- Atuação em desenvolvimento de software e operações de TI.
-- Interesse em desenvolvimento full-stack e arquitetura de software.
-- Foco na construção de soluções tecnológicas práticas e eficientes.
-- Previsão de formação: 2027.
+Minha experiência anterior na área comercial B2B contribui para compreender as necessidades do negócio e transformá-las em soluções tecnológicas.
 
 ## Experiência Profissional
 
 ### CellCorp | Estagiário de TI
 
-- Desenvolvimento de sistemas internos e CRM.
-- Automação de processos empresariais.
-- Integração de APIs REST.
-- Processamento e gerenciamento de dados.
-- Infraestrutura de TI, operações e suporte técnico.
+- Desenvolvimento full-stack e manutenção de sistemas internos com TypeScript.
+- Integração de APIs REST, processamento de dados com Python e automação de processos.
+- Desenvolvimento de relatórios gerenciais e ferramentas operacionais.
+- Levantamento de requisitos e colaboração com a equipe comercial.
+- Uso de ferramentas de IA no desenvolvimento de software e na resolução de problemas.
 
 ## Tecnologias
 
 ### Linguagens
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -67,31 +63,33 @@ Atuo no desenvolvimento de sistemas internos, integração de APIs e automação
 ### Bancos de Dados e Integrações
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-333333?style=for-the-badge)
 
-### Ferramentas de Desenvolvimento
+### Nuvem e Versionamento
 
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
 ## Projetos em Destaque
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [ASSUMA Website](https://github.com/luansorrilha/assuma-website) | Site institucional responsivo com foco em sustentabilidade e experiência do usuário. [Demonstração](https://luansorrilha.github.io/assuma-website/) | HTML, CSS, JavaScript |
-| Central de Chamados | Sistema de gerenciamento de chamados com comunicação em tempo real. | C#, ASP.NET Core, SQL Server, SignalR |
-| EcoAções | Aplicativo mobile voltado a iniciativas e ações ambientais. | Flutter, Dart, Firebase |
+| [Central de Chamados](https://github.com/luansorrilha/it-helpdesk) | Sistema acadêmico de chamados com atualizações em tempo real e cache HTTP (ETag). | C#, .NET 8, SQL Server, SignalR |
+| [ASSUMA Website](https://github.com/luansorrilha/assuma-website) | Site responsivo acadêmico com foco em sustentabilidade. [Demonstração](https://luansorrilha.github.io/assuma-website/) | HTML, CSS, JavaScript |
+| EcoAções (ainda não publicado) | Aplicativo acadêmico voltado a ações ambientais. | Flutter, Dart, Firebase |
 
 ## Projetos Profissionais
 
 | Projeto | Descrição |
 |---|---|
-| CRM Corporativo | Sistema interno de gerenciamento de relacionamento com clientes. |
-| Automação de Leads | Plataforma de coleta de dados empresariais, integração de APIs e automação de processos comerciais. |
+| CRM Corporativo | Sistema interno de gestão de clientes e processos operacionais. |
+| Automação de Dados | Processamento de dados empresariais, integração de APIs e automação de processos. |
+| Relatórios Operacionais | Consolidação de dados e desenvolvimento de relatórios gerenciais. |
 
 *Os repositórios dos projetos corporativos são privados por razões de confidencialidade.*
 
@@ -103,8 +101,3 @@ Tecnólogo em Análise e Desenvolvimento de Sistemas.
 
 Previsão de conclusão: 2027.
 
----
-
-<p align="center">
-  <i>Desenvolvendo soluções de software que conectam tecnologia e negócios.</i>
-</p>
