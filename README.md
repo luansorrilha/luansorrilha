@@ -83,7 +83,7 @@ My previous experience in B2B sales helps me understand business requirements an
 |---|---|---|
 | [IT Help Desk](https://github.com/luansorrilha/it-helpdesk) | Academic ticket management system with real-time updates and HTTP caching (ETag). | C#, .NET 8, SQL Server, SignalR |
 | [ASSUMA Website](https://github.com/luansorrilha/assuma-website) | Academic responsive website focused on sustainability. [Live Demo](https://luansorrilha.github.io/assuma-website/) | HTML, CSS, JavaScript |
-| EcoAções (not yet published) | Academic mobile app for environmental initiatives. | Flutter, Dart, Firebase |
+| [EcoAções](https://github.com/luansorrilha/ecoacoes) | Academic application for community environmental actions with ViaCEP integration and a real-time Firestore board. | Flutter, Dart, Firebase Emulator, ViaCEP |
 
 ## Professional Projects
 
