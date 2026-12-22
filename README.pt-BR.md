@@ -81,7 +81,7 @@ Minha experiência anterior na área comercial B2B contribui para compreender as
 |---|---|---|
 | [Central de Chamados](https://github.com/luansorrilha/it-helpdesk) | Sistema acadêmico de chamados com atualizações em tempo real e cache HTTP (ETag). | C#, .NET 8, SQL Server, SignalR |
 | [ASSUMA Website](https://github.com/luansorrilha/assuma-website) | Site responsivo acadêmico com foco em sustentabilidade. [Demonstração](https://luansorrilha.github.io/assuma-website/) | HTML, CSS, JavaScript |
-| EcoAções (ainda não publicado) | Aplicativo acadêmico voltado a ações ambientais. | Flutter, Dart, Firebase |
+| [EcoAções](https://github.com/luansorrilha/ecoacoes) | Aplicação acadêmica de ações ambientais comunitárias com integração ViaCEP e mural em tempo real no Firestore. | Flutter, Dart, Firebase Emulator, ViaCEP |
 
 ## Projetos Profissionais
 
